@@ -1,0 +1,8 @@
+gradio
+sentence-transformers
+faiss-cpu
+pymupdf
+transformers
+torch
+scikit-learn
+numpy
